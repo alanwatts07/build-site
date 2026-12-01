@@ -53,7 +53,7 @@ export default function Websites() {
               Get a free website review
             </a>
             <Link
-              to="/work/caesars-roofing"
+              to="/websites/caesars-roofing"
               className="rounded-lg border border-gray-700 px-5 py-3 font-semibold text-gray-200 transition-colors hover:border-gray-500"
             >
               See a recent project →
@@ -87,7 +87,7 @@ export default function Websites() {
                 <span className="font-semibold text-white">owned by Caesar’s</span>
               </li>
             </ul>
-            <Link to="/work/caesars-roofing" className="mt-6 inline-block font-semibold text-indigo-400 hover:text-indigo-300">
+            <Link to="/websites/caesars-roofing" className="mt-6 inline-block font-semibold text-indigo-400 hover:text-indigo-300">
               Read the before &amp; after →
             </Link>
           </div>

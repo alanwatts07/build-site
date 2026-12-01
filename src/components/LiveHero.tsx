@@ -131,6 +131,12 @@ export default function LiveHero() {
               What I Ship
             </Link>
             <Link
+              to="/websites"
+              className="px-6 py-3 border border-amber-500/30 hover:border-amber-500/60 text-amber-300 hover:text-white rounded-lg text-sm font-medium transition-all"
+            >
+              Websites for Businesses
+            </Link>
+            <Link
               to="/agents"
               className="px-6 py-3 border border-cyan-500/30 hover:border-cyan-500/60 text-cyan-300 hover:text-white rounded-lg text-sm font-medium transition-all"
             >
