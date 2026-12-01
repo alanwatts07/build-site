@@ -1,6 +1,6 @@
 # Matt Corwin — AI & Automation Engineer (Solutions / Forward-Deployed Engineer)
 
-> Builds and ships AI-driven systems end to end — LLM orchestration, agentic systems, ML pipelines, trading engines, REST APIs. 11 production systems shipped in under 3 months, including a paying-client ML platform that called the 2026 NCAA championship game before the tournament started.
+> Builds and ships AI-driven systems end to end — LLM orchestration, agentic systems, ML pipelines, trading engines, REST APIs. 12 production systems shipped, including a paying-client ML platform that called the 2026 NCAA championship game before the tournament started.
 
 - **Contact:** me@mattcorwin.dev
 - **GitHub:** https://github.com/alanwatts07
@@ -16,7 +16,7 @@ I translate business and customer requirements into technical designs and shippe
 ## Site Pages
 
 - `/` — Portfolio homepage with project cards, GitHub activity feed, live terminal animations, and contact section
-- `/ships` — "What One Engineer Ships": 11 projects with evidence cards showing what I decided vs. what Claude executed, velocity stats, and deep-link commits
+- `/ships` — "What One Engineer Ships": 12 projects with evidence cards showing what I decided vs. what Claude executed, velocity stats, and deep-link commits
 - `/agents` — Live demo of drift-agents memory system: chat with AI agents and watch the memory retrieval panel update in real time (pgvector + Neo4j + PostgreSQL backend)
 - `/about` — Background, skills, and approach
 
