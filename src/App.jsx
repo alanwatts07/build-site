@@ -16,6 +16,8 @@ const Footer = lazy(() => import('./components/Footer'))
 const About = lazy(() => import('./pages/About'))
 const Ships = lazy(() => import('./pages/Ships'))
 const Agents = lazy(() => import('./pages/Agents'))
+const Websites = lazy(() => import('./pages/Websites'))
+const CaseStudyCaesars = lazy(() => import('./pages/CaseStudyCaesars'))
 
 function SectionLoader() {
   return (
@@ -71,6 +73,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/ships" element={<Ships />} />
           <Route path="/agents" element={<Agents />} />
+          <Route path="/websites" element={<Websites />} />
+          <Route path="/websites/caesars-roofing" element={<CaseStudyCaesars />} />
         </Routes>
       </Suspense>
       <Suspense fallback={null}>

@@ -11,6 +11,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         ships: resolve(__dirname, 'ships.html'),
+        websites: resolve(__dirname, 'websites.html'),
       },
       output: {
         manualChunks: {
