@@ -15,6 +15,29 @@ export const openSourceContribution = {
 
 export const shipsProjects = [
   {
+    id: 'caesars-roofing',
+    title: "Caesar's Roofing — Client Website Rebuild",
+    oneLiner: 'Rebuilt a 50-year-old roofing company\'s website from a full crawl of their old site, and handed them the keys: they own it, no monthly lease',
+    repo: null, // client code, private
+    live: 'https://caesars-roofing.vercel.app',
+    created: '2026-11-13',
+    velocityStat: 'Paying client · ~60 pages migrated with every old URL kept · Lighthouse mobile performance 50 → 93',
+    keyLinks: [{ label: 'Before & after case study', url: 'https://mattcorwin.dev/websites/caesars-roofing' }],
+    iDid: [
+      'Found, scoped and sold the project to a local business; owned it from crawl to launch',
+      'Crawled the old WordPress site (HTML mirror + REST API) so no page, photo or review was lost',
+      'Kept every old page address working to protect their Google rankings',
+      'Quote form delivers to email (verified sending domain) and a Google Sheet, replying on the first success',
+      'Gave the owner a Sanity dashboard to swap the homepage video without calling me',
+    ],
+    claudeDid: [
+      'Next.js App Router build with Cache Components, route groups and an embedded Sanity Studio',
+      'Content pipeline: WordPress export → structured page data and optimized images',
+      'Phone fixes found by CPU-throttled browser testing: iOS zoom, pre-JavaScript submits, hero video load order',
+      'Before/after Lighthouse audits',
+    ],
+  },
+  {
     id: 'cbb-ml',
     title: 'March Madness ML — Freelance Client Platform',
     oneLiner: 'Built for a paying client — called the 2026 championship game, Michigan vs UConn, 5 weeks before the tournament started',
