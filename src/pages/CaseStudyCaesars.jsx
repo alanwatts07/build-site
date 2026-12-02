@@ -87,6 +87,25 @@ export default function CaseStudyCaesars() {
               </div>
             ))}
           </dl>
+          <p className="mt-4 text-sm text-gray-400">
+            Official Lighthouse reports (best of 3 runs each, 2026-12-02):{' '}
+            {[
+              ['Old site', 'caesars-old-site'],
+              ['New site', 'caesars-new-site'],
+            ].map(([name, f], i) => (
+              <span key={f}>
+                {i > 0 && ' · '}
+                {name}{' '}
+                <a href={`/work/lighthouse/${f}.html`} target="_blank" rel="noopener noreferrer" className="text-indigo-400 hover:text-indigo-300">
+                  report
+                </a>{' '}
+                /{' '}
+                <a href={`/work/lighthouse/${f}.json`} download className="text-indigo-400 hover:text-indigo-300">
+                  raw JSON
+                </a>
+              </span>
+            ))}
+          </p>
         </section>
 
         <section className="mt-16 grid gap-10 sm:grid-cols-2">
