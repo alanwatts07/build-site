@@ -21,7 +21,7 @@ export const shipsProjects = [
     repo: null, // client code, private
     live: 'https://caesars-roofing.vercel.app',
     created: '2026-11-13',
-    velocityStat: 'Paying client · ~60 pages migrated with every old URL kept · Lighthouse mobile performance 50 → 93',
+    velocityStat: 'Paying client · ~60 pages migrated with every old URL kept · Lighthouse mobile performance 52 → 89 (median of 3 runs)',
     keyLinks: [{ label: 'Before & after case study', url: 'https://mattcorwin.dev/websites/caesars-roofing' }],
     iDid: [
       'Found, scoped and sold the project to a local business; owned it from crawl to launch',

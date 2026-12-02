@@ -66,7 +66,7 @@ export default function CaseStudyCaesars() {
 
         <section className="mt-16">
           <h2 className="text-2xl font-bold text-white">The numbers</h2>
-          <p className="mt-2 text-sm text-gray-500">Google Lighthouse, mobile, same day, old site vs new site.</p>
+          <p className="mt-2 text-sm text-gray-500">Google Lighthouse, mobile, median of 3 runs per site, same day.</p>
           <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {caesars.scores.map((s) => (
               <div key={s.label} className="rounded-xl border border-gray-800 bg-gray-900/40 p-5">
