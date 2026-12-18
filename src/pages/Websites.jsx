@@ -151,11 +151,11 @@ export default function Websites() {
               <p className="mt-2 text-sm text-gray-400">One-time, depending on the size of the site. Quoted up front.</p>
             </div>
             <div className="rounded-xl border border-gray-800 bg-gray-900/40 p-6">
-              <p className="text-sm text-gray-400">Care plan</p>
+              <p className="text-sm text-gray-400">Care plan (optional)</p>
               <p className="mt-1 text-3xl font-bold text-white">
                 $50–$100<span className="text-base font-normal text-gray-400">/month</span>
               </p>
-              <p className="mt-2 text-sm text-gray-400">Hosting, security updates, lead delivery and small changes. Cancel anytime.</p>
+              <p className="mt-2 text-sm text-gray-400">Only if you want it. The site is yours either way, with no monthly fee required. Covers hosting, security updates, lead delivery and small changes. Cancel anytime.</p>
             </div>
           </div>
         </section>
