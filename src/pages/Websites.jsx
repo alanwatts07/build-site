@@ -37,7 +37,7 @@ export default function Websites() {
 
       <main className="mx-auto max-w-5xl px-6 pb-24">
         <header className="py-16 sm:py-24">
-          <p className="text-sm font-semibold uppercase tracking-widest text-indigo-400">Websites for local businesses</p>
+          <p className="text-sm font-semibold uppercase tracking-widest text-indigo-400">Websites for local businesses · Web by Matt</p>
           <h1 className="mt-4 max-w-3xl text-4xl font-bold leading-tight text-white sm:text-6xl">
             A website that’s fast, brings in leads, and that <span className="text-indigo-400">you actually own.</span>
           </h1>
@@ -45,12 +45,16 @@ export default function Websites() {
             For contractors, shops and service businesses in Haverhill and the Merrimack Valley. I rebuild your site from your
             existing content, launch it on your domain, and hand you the keys. If you ever leave, the site comes with you.
           </p>
+          <p className="mt-4 max-w-2xl text-base text-gray-300">
+            This is my local web business, <a href="https://webbymatt.com" className="font-semibold text-indigo-300 underline decoration-indigo-500/50 underline-offset-4 hover:text-white">Web by Matt</a>.
+            Real projects, prices and the free website check all live at webbymatt.com.
+          </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="mailto:me@mattcorwin.dev?subject=Free%20website%20review"
+              href="https://webbymatt.com/#check"
               className="rounded-lg bg-indigo-500 px-5 py-3 font-semibold text-white transition-colors hover:bg-indigo-400"
             >
-              Get a free website review
+              Get a free website check at Web by Matt
             </a>
             <Link
               to="/websites/caesars-roofing"
@@ -175,12 +179,20 @@ export default function Websites() {
             Send me your website address. I’ll tell you who runs it, how it performs on phones, and what a rebuild would look
             like. Free, no obligation.
           </p>
-          <a
-            href="mailto:me@mattcorwin.dev?subject=Free%20website%20review"
-            className="mt-6 inline-block rounded-lg bg-indigo-500 px-6 py-3 font-semibold text-white transition-colors hover:bg-indigo-400"
-          >
-            me@mattcorwin.dev
-          </a>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <a
+              href="https://webbymatt.com/#check"
+              className="inline-block rounded-lg bg-indigo-500 px-6 py-3 font-semibold text-white transition-colors hover:bg-indigo-400"
+            >
+              Free website check at webbymatt.com
+            </a>
+            <a
+              href="mailto:me@mattcorwin.dev?subject=Free%20website%20review"
+              className="inline-block rounded-lg border border-gray-700 px-6 py-3 font-semibold text-gray-200 transition-colors hover:border-gray-500"
+            >
+              me@mattcorwin.dev
+            </a>
+          </div>
         </section>
       </main>
     </div>

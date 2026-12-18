@@ -8,7 +8,8 @@ export default function Footer() {
           {currentYear} Matt Corwin. Built with React & Tailwind.
         </p>
         <p className="text-sm text-gray-600">
-          AI &amp; Automation Engineer
+          AI &amp; Automation Engineer · Local business websites:{' '}
+          <a href="https://webbymatt.com" className="text-indigo-300 hover:text-white">Web by Matt</a>
         </p>
       </div>
     </footer>
