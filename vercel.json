@@ -2,17 +2,44 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
+  "redirects": [
+    {
+      "source": "/book",
+      "destination": "https://book.mattcorwin.dev",
+      "permanent": true
+    },
+    {
+      "source": "/book/(.*)",
+      "destination": "https://book.mattcorwin.dev/$1",
+      "permanent": true
+    }
+  ],
   "rewrites": [
-    { "source": "/ships", "destination": "/ships.html" },
-    { "source": "/websites", "destination": "/websites.html" },
-    { "source": "/websites/(.*)", "destination": "/websites.html" },
-    { "source": "/(.*)", "destination": "/" }
+    {
+      "source": "/ships",
+      "destination": "/ships.html"
+    },
+    {
+      "source": "/websites",
+      "destination": "/websites.html"
+    },
+    {
+      "source": "/websites/(.*)",
+      "destination": "/websites.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/"
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     }
   ]

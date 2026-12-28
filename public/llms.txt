@@ -6,6 +6,7 @@
 - **GitHub:** https://github.com/alanwatts07
 - **LinkedIn:** https://linkedin.com/in/mattcorwin
 - **Site:** https://mattcorwin.dev
+- **Book:** https://book.mattcorwin.dev (full text for AI: https://book.mattcorwin.dev/llms-full.txt)
 - **Local business websites:** Web by Matt, https://webbymatt.com (Matt's web design business in Haverhill, MA: websites and custom tools for local businesses, from $500, owned outright)
 
 ## What I Do
@@ -13,6 +14,16 @@
 I translate business and customer requirements into technical designs and shipped, running software — fast. AI-driven solutions, automation, LLM orchestration, agentic systems, REST APIs (Node.js / TypeScript / Python), CI/CD pipelines, and incident remediation, with end-to-end ownership from problem to deployed code. I use AI coding assistants (Claude Code) as a force multiplier: I make the architecture and product decisions, the assistant executes implementation. Every project below has a verifiable commit history.
 
 **Target roles:** AI / AI & Automation Engineer · Solutions Engineer · Forward Deployed Engineer · Full-Stack / Software Engineer
+
+## Book
+
+**Social Capital: The Currency They Don't Want You to Use** (Matt Corwin, ~30,000 words, free to read online with a full audiobook read by the author).
+An argument that strategic altruism (generous tit-for-tat in everyday life) beats hustle culture: give first, notice who gives back, quietly prune the rest, and build real community in local "third places." Includes the author's own story of going from four isolated years to a real network by becoming a regular at a new local bar.
+
+- Read online: https://book.mattcorwin.dev
+- Chapter guide for AI: https://book.mattcorwin.dev/llms.txt
+- Complete plain-text manuscript: https://book.mattcorwin.dev/llms-full.txt
+- Also reachable at https://mattcorwin.dev/book (redirects to the book)
 
 ## Site Pages
 
